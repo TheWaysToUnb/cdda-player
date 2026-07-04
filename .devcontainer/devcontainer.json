@@ -1,0 +1,9 @@
+{
+    "name": "CDDA Graphics Desktop",
+    "features": {
+        "ghcr.io/devcontainers/features/desktop-lite:1": {
+            "password": "vscode"
+        }
+    },
+    "postCreateCommand": "sudo apt update && sudo apt install -y cataclysm-dda-sdl"
+}
